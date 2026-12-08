@@ -16,7 +16,7 @@
 - 💻 I build **RESTful backends** with ASP.NET Core & Entity Framework Core, and **responsive front ends** with React
 - 🧠 Recently shipped **Brainova** — an AI brain-tumor MRI analysis platform (my graduation project)
 - 🔭 Experienced across the full lifecycle: API design, data modeling, authentication, real-time features (SignalR), and cloud deployment
-- 🌐 Portfolio: **[abdalruhmanissa.github.io/Portfolio](https://abdalruhmanissa.github.io/Portfolio/)**
+- 🌐 Portfolio: **[abdalruhmanissa.github.io/Portfolio](https://abdalruhmanissa.github.io/Portfolio/?ref=github)**
 - 📫 Reach me at **abdalruhman.issa04@gmail.com**
 
 ---
